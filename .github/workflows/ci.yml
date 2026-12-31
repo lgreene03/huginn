@@ -58,7 +58,7 @@ jobs:
       # upgrade (v1.64.x, built with Go 1.24, rejected Go 1.25 modules). v2.15.0
       # is built with Go 1.27.0, so it lints this go1.26.11 module. Bump this
       # deliberately alongside go.mod.
-      uses: golangci/golangci-lint-action@v9
+      uses: golangci/golangci-lint-action@v10
       with:
         version: v2.15.0
         args: --timeout=5m
